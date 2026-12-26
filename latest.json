@@ -1,15 +1,15 @@
 {
- "version": "3.1.3",
- "notes": "First version that updates itself",
- "pub_date": "2026-12-26T15:54:25.895Z",
+ "version": "3.1.4",
+ "notes": "Click the bed or the bottle and it asks what to log",
+ "pub_date": "2026-12-26T20:37:07.595Z",
  "platforms": {
   "windows-x86_64": {
-   "url": "https://raw.githubusercontent.com/dabirbie/candlemark-updates/main/Candlemark-3.1.3-Windows-setup.exe",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSek1iN01PVWYxRFFITlVLWHg0TW1TajZzamtDdmN1TlNTRVJIN0lCdGRwdVZRRmhpcHhKankvdnAwNFNVZ1Rhbzg1Z1hFd0o4akxPQkxWQXlxMldRYjJ2K0dGRGJQa1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAwNDY1CWZpbGU6Q2FuZGxlbWFyay0zLjEuMy1XaW5kb3dzLXNldHVwLmV4ZQl2ZXJzaW9uOjMuMS4zCkFyZHh5bHZLN3VuT0JsQTBYSHp6dzJVL0xRSTYxZmtlN25iQ0RPZk92bzZBVGIxS2cxY3BRYTVLZTdBeGZTWGdvcnFjWDRMc0U4V21zOFJxcWFrMEFBPT0K"
+   "url": "https://raw.githubusercontent.com/dabirbie/candlemark-updates/main/Candlemark-3.1.4-Windows-setup.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSek1iN01PVWYxRGFZdGp5eDBmK0VhbGdHWk9wNXorRlMvRnZqWjdKTkltSzZPZCs1czhyeWJaS01xbTZyRGJKUnZyajc0QkxFZVBwMUlsTWNCY3U2L3Z4SUVGaFN1WUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE3NDI3CWZpbGU6Q2FuZGxlbWFyay0zLjEuNC1XaW5kb3dzLXNldHVwLmV4ZQl2ZXJzaW9uOjMuMS40CjZ0c0c4YjlvMzhtTGQyLzEzYlYzeEVyZ2krQzZZUlNvZHU3NzdVSTF5THZhWkFSOGhrd3NXN1d1SkM5Z21JbkhxNlhPM1ZTWHcvcGQ3S2pCcG1Db0NBPT0K"
   },
   "darwin-aarch64": {
-   "url": "https://raw.githubusercontent.com/dabirbie/candlemark-updates/main/Candlemark-3.1.3-Mac.app.tar.gz",
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSek1iN01PVWYxRFdVVVFMZkM4NU5kYkY0c2NwNXdsaDl1bDRxRkEyc3ZEU3NjUERDOVplTTAxS3BRRU5MaW80Q1FhQmp3MzdQS1A5RFVFWktobFlndzRyOVRnaVFKUHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAwNDY1CWZpbGU6Q2FuZGxlbWFyay0zLjEuMy1NYWMuYXBwLnRhci5negl2ZXJzaW9uOjMuMS4zCnhlTk90VGV1UnloaDBzQXZ1dHMzSEowNFdmWmZNNk9kODVKZWg2b1d1cm1OMVQwUEE2aXQ4UjhDd0YxSmhnMEFFbFJBeXlUZTRaM1dTTko3cjdaMkNnPT0K"
+   "url": "https://raw.githubusercontent.com/dabirbie/candlemark-updates/main/Candlemark-3.1.4-Mac.app.tar.gz",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSek1iN01PVWYxRFYxQlVRSTlhZE5OTnM4VGEzU0VtUVY1bGsvdFdEZ2FjUlpid054N080cUU0emh2bEwydm8weUtTRmdiWDVoUVhWZ0VXRzY2eURxNGhmUllOd2RmbFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE3NDI3CWZpbGU6Q2FuZGxlbWFyay0zLjEuNC1NYWMuYXBwLnRhci5negl2ZXJzaW9uOjMuMS40CnRCakJpVU9KbjM4bndUTXlyZDdocjN5K0xlcHQ3MzAyc0JZQlpTejdiM21VSnE0eDRWYldxa3VhUjd6aFJCRVVneENiLzcrQ0dJQ215K2htZDd0SEFRPT0K"
   }
  }
 }
